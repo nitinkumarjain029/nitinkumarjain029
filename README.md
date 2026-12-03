@@ -1,131 +1,147 @@
-```{=html}
-<h1 align="center">
-```
-Hi, I'm Nitin Jain 👋
-```{=html}
-</h1>
-```
-```{=html}
-<h3 align="center">
-```
-Senior Software Developer \| Full-Stack GenAI & AI Engineer
-```{=html}
-</h3>
-```
-```{=html}
-<p align="center">
-```
-Building intelligent applications with React, Python, FastAPI, LLMs, and
-Retrieval-Augmented Generation (RAG).
-```{=html}
-</p>
-```
+# Hi, I'm Nitin Jain 👋
 
-------------------------------------------------------------------------
+### Senior Software Developer | React Developer | Aspiring GenAI Engineer
 
-## About Me
+I am a Software Developer with **8 years of experience in software development**, primarily specializing in React and frontend engineering. Currently, I am expanding my expertise into **Generative AI, LLMs, Python, and AI application development**.
 
--   💻 Software developer with **8 years of experience**, primarily
-    focused on **React and frontend development**.
--   🤖 Expanding my engineering experience into **Generative AI and AI
-    application development**.
--   🔧 Building backend services and AI-powered applications with
-    **Python, FastAPI, LLMs, embeddings, and vector databases**.
--   📄 Currently developing an **Enterprise Document Intelligence &
-    RAG-based Q&A Platform** that lets users upload PDF documents and
-    ask questions grounded in their content.
--   🎯 Interested in **GenAI Engineer, AI Engineer, and Full-Stack AI
-    Engineer** opportunities.
+I enjoy building scalable applications, developing REST APIs, integrating AI models, and solving real-world problems through technology.
 
-## Technical Skills
+---
 
-  -----------------------------------------------------------------------
-  Area                                Technologies
-  ----------------------------------- -----------------------------------
-  Frontend                            React, JavaScript, HTML, CSS,
-                                      Bootstrap
+## 🚀 About Me
 
-  Backend                             Python, FastAPI, REST APIs,
-                                      Pydantic
+- 💻 8 years of experience in Software Development.
+- ⚛️ Strong experience in React.js and JavaScript.
+- 🐍 Working with Python and FastAPI for backend development.
+- 🤖 Focused on Generative AI, LLMs, RAG, and Agentic AI.
+- 📚 Building production-oriented AI applications.
+- 🔍 Exploring LangChain, LangGraph, Vector Databases, and AI Agents.
+- 🎯 Aspiring to become a GenAI / AI Engineer.
 
-  Generative AI                       LLM integration, prompt
-                                      engineering, embeddings, RAG
+---
 
-  AI Frameworks & Tools               LangChain, LangGraph, Ollama
+## 🛠️ Technical Skills
 
-  Vector Database                     ChromaDB
+### Frontend Development
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- REST API Integration
+- Axios
 
-  Data & Persistence                  SQLAlchemy, SQLite, Alembic
+### Backend Development
+- Python
+- FastAPI
+- REST APIs
+- Pydantic
+- SQLAlchemy
+- SQLite
+- Alembic
 
-  Authentication & Security           JWT, access/refresh tokens, bcrypt,
-                                      role-based access
+### Generative AI & LLM
+- Generative AI
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Text Embeddings
+- Semantic Search
+- LangChain
+- LangGraph
+- Ollama
+- AI Agents
 
-  PDF Processing                      PyPDF, text extraction, chunking,
-                                      metadata
+### Vector Database & AI Tools
+- ChromaDB
+- Ollama Embeddings
+- Vector Search
+- Document Processing
+- PyPDF
 
-  Testing & Quality                   Pytest, API testing, logging
+### Authentication & Security
+- JWT Authentication
+- Access & Refresh Tokens
+- Bcrypt
+- Role-Based Access Control
 
-  DevOps & Tools                      Docker, Docker Compose, Git, GitHub
-                                      Actions
-  -----------------------------------------------------------------------
+### DevOps & Testing
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- GitHub Actions
+- Pytest
+- API Testing
+- Logging & Error Handling
 
-## Featured Project
+---
 
-### Enterprise Document Intelligence & RAG-Based Q&A Platform
+## 🔥 Featured Project
 
-A document question-answering application built to retrieve relevant
-information from uploaded PDF files and generate context-grounded
-answers.
+### Enterprise Document Intelligence – RAG-Based AI Chatbot
 
-**Key capabilities** - PDF upload and validation. - Text extraction with
-page information. - Text chunking with overlap for retrieval. -
-Embedding generation using Ollama (`nomic-embed-text`). - Vector storage
-and semantic search with ChromaDB. - LLM integration using Ollama. -
-Document identity and duplicate detection using SHA-256 content
-hashes. - FastAPI endpoints for document ingestion and AI questions. -
-SQLAlchemy persistence and Alembic database migrations. - JWT
-authentication and protected API routes. - Automated tests with
-Pytest. - Docker-based development and GitHub Actions CI.
+**Tech Stack:** React, Python, FastAPI, Ollama, ChromaDB, SQLAlchemy, SQLite, Docker
 
-**Technology flow**
+Developing an AI-powered document question-answering platform using Retrieval-Augmented Generation (RAG).
 
-`React UI → FastAPI → PDF Processing → Embeddings → ChromaDB → Relevant Context → LLM → Answer`
+**Key Features:**
 
-**Repository:** [FastAPI GenAI
-Project](https://github.com/nitinkumarjain029/fastapi-genai-project)
+- Upload and process PDF documents.
+- Extract text from PDF files.
+- Intelligent text chunking with overlap.
+- Generate embeddings using Ollama (`nomic-embed-text`).
+- Store and retrieve document embeddings using ChromaDB.
+- Semantic search for relevant document information.
+- Integrate LLMs to generate context-aware answers.
+- Prevent duplicate document ingestion using SHA-256 content hashing.
+- Store document metadata and ingestion status.
+- JWT-based authentication and protected APIs.
+- Database migrations using Alembic.
+- Automated testing using Pytest.
+- Docker-based application environment.
 
-## What I'm Currently Focusing On
+**Architecture:**
 
--   Production-ready RAG pipelines and retrieval quality.
--   Multi-document retrieval, metadata filtering, and source citations.
--   LangChain and LangGraph for AI workflows and agents.
--   FastAPI integration patterns for scalable AI applications.
--   Docker, CI/CD, and deployment fundamentals for AI services.
+React Frontend → FastAPI Backend → PDF Processing → Embeddings → ChromaDB → Semantic Retrieval → LLM → AI Response
 
-## Professional Strengths
+**GitHub Repository:**
 
--   Strong experience building user-facing applications with React.
--   Experience designing REST APIs and structured backend services.
--   Practical implementation of authentication, database migrations, and
-    automated testing.
--   Focus on maintainable code, logging, error handling, and reliable
-    application behavior.
--   Comfortable working across frontend and backend layers.
+[FastAPI GenAI Project](https://github.com/nitinkumarjain029/fastapi-genai-project)
 
-## Connect With Me
+---
 
--   **GitHub:**
-    [nitinkumarjain029](https://github.com/nitinkumarjain029)
--   **LinkedIn:** \[Add your LinkedIn profile URL\]
--   **Email:** \[Add your professional email address\]
+## 📈 Currently Learning & Exploring
 
-------------------------------------------------------------------------
+- Advanced Retrieval-Augmented Generation (RAG).
+- Production-level RAG architecture.
+- Multi-document retrieval and metadata filtering.
+- Reranking and contextual retrieval.
+- LangChain and LangGraph.
+- Agentic AI and AI Agents.
+- LLM Integration and Optimization.
+- Scalable AI Backend Development.
+- Docker and CI/CD for AI applications.
 
-```{=html}
-<p align="center">
-```
-Open to connecting with engineers, teams, and opportunities in
-Generative AI and Full-Stack AI Engineering.
-```{=html}
-</p>
-```
+---
+
+## 💡 My Development Approach
+
+- Writing clean, maintainable, and reusable code.
+- Building scalable REST APIs.
+- Developing practical AI-powered applications.
+- Implementing proper logging and error handling.
+- Writing automated tests.
+- Focusing on production-ready solutions rather than temporary fixes.
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** https://github.com/nitinkumarjain029
+- **LinkedIn:** Add your LinkedIn profile URL
+- **Email:** Add your professional email
+
+---
+
+⭐ *Passionate about combining Software Engineering with Generative AI to build intelligent, scalable, and impactful applications.*
